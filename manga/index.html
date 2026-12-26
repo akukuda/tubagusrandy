@@ -17,7 +17,7 @@ figure{margin:28px 0 0}figcaption{font-weight:700;font-size:19px;padding-top:8px
 <p class="note">Baca panel dari kanan ke kiri, atas ke bawah.</p><main id="m"></main>
 <section><div><h2>Lembar karakter</h2><div id="k"></div></div></section>
 <script>{
-const alt=['Rumor tentang The Mad Psychopath','Haseo dan goblin terakhir','Tiba di Kota Balensia','Toko herbal Essences','Quest dari Giya, lalu log out','Elliot di dunia nyata','Makan malam bersama Ryan','Mimpi tentang Icarus','Bangun dan login kembali','Haseo menerima quest, bersambung'];
-m.innerHTML=alt.map((a,i)=>`<img loading="lazy" width="1600" height="2280" src="halaman/halaman-${String(i+2).padStart(2,'0')}.jpg" alt="Halaman ${i+2}: ${a}">`).join('');
+const alt=['Rumor tentang The Mad Psychopath','Haseo menebas gerombolan goblin','Panorama dunia Antasiana','Kudeta kerajaan Elusiana','Haseo dan goblin terakhir','Tiba di Kota Balensia','Kerumunan kota dan gang Essences','Toko herbal Essences','Quest dari Giya, lalu log out','Elliot di dunia nyata','Makan malam bersama Ryan','Mimpi tentang kawanan Knight Boar','Icarus membuka helm','Bangun, memakai headset, login kembali','Haseo menerima quest, bersambung'];
+m.innerHTML=alt.map((a,i)=>`<img loading="lazy" width="${i==2?3200:1600}" height="2280" src="halaman/halaman-${String(i+2).padStart(2,'0')}.jpg" alt="Halaman ${i+2}: ${a}">`).join('');
 k.innerHTML=[['haseo','Haseo, The Mad Psychopath'],['elliot','Elliot Bright, Haseo di dunia nyata'],['giya','Giya, pemilik toko Essences'],['icarus','Icarus'],['ryan','Ryan']].map(([f,n])=>`<figure><img loading="lazy" width="1920" height="1080" src="karakter/${f}.jpg" alt="Lembar karakter ${n}"><figcaption>${n}</figcaption></figure>`).join('');
 }</script></body></html>

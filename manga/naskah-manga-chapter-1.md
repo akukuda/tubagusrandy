@@ -2,8 +2,8 @@
 
 Naskah manga (22 halaman), diadaptasi dari skrip novel.
 
-> **Status gambar:** folder `halaman/` berisi versi ringkas (11 gambar, halaman 1 berupa spread). Naskah di bawah adalah versi lengkap 22 halaman.
-> Yang belum digambar: spread dunia Antasiana, kudeta Elusiana, aksi tebasan Haseo, kerumunan kota, adegan minum potion, kawanan Knight Boar, dan Elliot memakai headset VR.
+> **Status gambar:** folder `halaman/` berisi versi ringkas (16 gambar, halaman 1 dan 4 berupa spread). Naskah di bawah adalah versi lengkap 22 halaman.
+> Yang belum digambar: adegan minum potion. Beberapa dialog dan panel diringkas dari naskah.
 
 - **Arah baca:** kanan ke kiri, sama seperti referensi. Urutan panel di bawah = urutan baca.
 - **Format:** B5 portrait. Halaman 4–5 adalah spread dua halaman.
